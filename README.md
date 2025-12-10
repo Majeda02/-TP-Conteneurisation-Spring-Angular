@@ -14,6 +14,11 @@
 <img width="960" height="473" alt="Capture d&#39;écran 2025-12-10 134124" src="https://github.com/user-attachments/assets/b4e961f4-f633-4ddb-8e7d-50789343e014" />
 <img width="960" height="479" alt="Capture d&#39;écran 2025-12-10 140243" src="https://github.com/user-attachments/assets/5fb73818-5399-44c8-9335-b49234a07311" />
 
+### Auteur
+* Nom : BEN-LAGHFIRI Majeda
+* Cours: Architecture Microservices : Conception, Déploiement et Orchestration
+* Date : Decembre 2025
+* Encadré par : Pr.Mohamed LACHGAR
 
 
 
